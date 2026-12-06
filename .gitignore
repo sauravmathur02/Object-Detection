@@ -29,6 +29,39 @@ SampleVideosForDetection/
 # Weights
 *.pt
 
+# Custom-trained production and benchmark weights (<100MB)
+!experiments/yolov5/train_yolov5s_v1/weights/best.pt
+!experiments/yolov5/train_yolov5m/weights/best.pt
+!runs/
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/train_yolov8n/
+runs/detect/train_yolov8n/*
+!runs/detect/train_yolov8n/weights/
+runs/detect/train_yolov8n/weights/*
+!runs/detect/train_yolov8n/weights/best.pt
+!runs/detect/train_yolov8s2/
+runs/detect/train_yolov8s2/*
+!runs/detect/train_yolov8s2/weights/
+runs/detect/train_yolov8s2/weights/*
+!runs/detect/train_yolov8s2/weights/best.pt
+!runs/detect/train_yolov8m/
+runs/detect/train_yolov8m/*
+!runs/detect/train_yolov8m/weights/
+runs/detect/train_yolov8m/weights/*
+!runs/detect/train_yolov8m/weights/best.pt
+!runs/detect/train_fast2/
+runs/detect/train_fast2/*
+!runs/detect/train_fast2/weights/
+runs/detect/train_fast2/weights/*
+!runs/detect/train_fast2/weights/best.pt
+!runs/detect/object_stage4_riderfix4/
+runs/detect/object_stage4_riderfix4/*
+!runs/detect/object_stage4_riderfix4/weights/
+runs/detect/object_stage4_riderfix4/weights/*
+!runs/detect/object_stage4_riderfix4/weights/best.pt
+
 # Videos
 *.mp4
 *.mkv
